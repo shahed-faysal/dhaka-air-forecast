@@ -3,8 +3,9 @@
 A 72-hour PM2.5 forecast for Dhaka, Chattogram, Khulna and Rajshahi, with a live
 dashboard that also shows where the model is wrong.
 
-<!-- Add a screenshot here: ![Dashboard](docs/dashboard.png) -->
-<!-- Add your live link here after deploying -->
+**[Open the live dashboard](https://dhaka-air-forecast-jtprpkq3hafadkfe5qjjrn.streamlit.app/)**
+
+![Dashboard](docs/dashboard.jpg)
 
 ## Results
 
